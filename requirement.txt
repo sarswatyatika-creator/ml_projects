@@ -1,0 +1,10 @@
+numpy
+pandas
+Matplotlib	
+Seaborn	
+Scikit-learn	
+SQLAlchemy	
+PyMySQL	
+python-dotenv	
+Joblib	
+Flask
